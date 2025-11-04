@@ -1,4 +1,4 @@
-# Machine Learning from Data - Project Summaries  
+# Advanced Machine Learning - Project Summaries  
 ### Reichman University (RUNI) - 2025B  
 
 ---
