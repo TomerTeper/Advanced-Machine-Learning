@@ -3,7 +3,7 @@
 
 ---
 
-## Exercise 1 – t-SNE: Dimensionality Reduction and Visualization
+## Exercise 1 - t-SNE: Dimensionality Reduction and Visualization
 **Goal:**  
 Implemented **t-distributed Stochastic Neighbor Embedding (t-SNE)** from scratch using NumPy to visualize high-dimensional data (MNIST digits) in 2D.  
 
@@ -21,7 +21,7 @@ Implemented **t-distributed Stochastic Neighbor Embedding (t-SNE)** from scratch
 
 ---
 
-## Exercise 2 – Boosting: Building a Strong Classifier from Weak Learners
+## Exercise 2 - Boosting: Building a Strong Classifier from Weak Learners
 **Goal:**  
 Implemented **AdaBoost** from scratch and compared it to Scikit-learn’s AdaBoost, Gradient Boosting, and Random Forest.  
 
@@ -40,7 +40,7 @@ Implemented **AdaBoost** from scratch and compared it to Scikit-learn’s AdaBoo
 
 ---
 
-## Final Project – Kaggle Competition: Store Revenue Forecasting (🥈 2nd Place)
+## Final Project - Kaggle Competition: Store Revenue Forecasting (🥈 2nd Place)
 **Goal:**  
 Forecast daily store revenues using **gradient boosting ensembles** for the [RUNI Advanced Machine Learning Competition 2025](https://www.kaggle.com/competitions/advanced-machine-learning-competition-2025-runi/leaderboard?tab=public).  
 
